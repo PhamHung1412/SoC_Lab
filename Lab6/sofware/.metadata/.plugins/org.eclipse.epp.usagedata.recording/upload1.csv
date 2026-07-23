@@ -1,0 +1,276 @@
+what,kind,bundleId,bundleVersion,description,time
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781249957439
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781249970757
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250010037
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250014143
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250129962
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250134505
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781250134976
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.selectAll",1781250135502
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781250135841
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250136442
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250139196
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781250139237
+activated,view,org.eclipse.ui.views,3.6.0.v20110928-1505,"org.eclipse.ui.views.ContentOutline",1781250148034
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781250149890
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781250175806
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781250176921
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250178279
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250179974
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250183140
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250184273
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781250184590
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250185891
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250186121
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250190231
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.copy",1781250225849
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250226460
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250240164
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250245361
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250255509
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250259997
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250289239
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781250291120
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781250292527
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781250293266
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781250294516
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250296362
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250297892
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250301843
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250303055
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781250303393
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250304761
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250304983
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250308967
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250361214
+error,log,,,"Unhandled event loop exception",1781250363160
+error,log,,,"Unhandled event loop exception",1781250363175
+error,log,,,"Unhandled event loop exception",1781250363218
+error,log,,,"Unhandled event loop exception",1781250363241
+error,log,,,"Unhandled event loop exception",1781250363274
+error,log,,,"Unhandled event loop exception",1781250363309
+error,log,,,"Unhandled event loop exception",1781250363338
+error,log,,,"Unhandled event loop exception",1781250363368
+error,log,,,"Unhandled event loop exception",1781250363399
+error,log,,,"Unhandled event loop exception",1781250363424
+error,log,,,"Unhandled event loop exception",1781250363457
+error,log,,,"Unhandled event loop exception",1781250363489
+error,log,,,"Unhandled event loop exception",1781250363515
+error,log,,,"Unhandled event loop exception",1781250363541
+error,log,,,"Unhandled event loop exception",1781250363579
+error,log,,,"Unhandled event loop exception",1781250363607
+error,log,,,"Unhandled event loop exception",1781250363639
+error,log,,,"Unhandled event loop exception",1781250363666
+error,log,,,"Unhandled event loop exception",1781250363699
+error,log,,,"Unhandled event loop exception",1781250363730
+error,log,,,"Unhandled event loop exception",1781250363759
+error,log,,,"Unhandled event loop exception",1781250363789
+error,log,,,"Unhandled event loop exception",1781250363815
+error,log,,,"Unhandled event loop exception",1781250363850
+error,log,,,"Unhandled event loop exception",1781250363874
+error,log,,,"Unhandled event loop exception",1781250363909
+error,log,,,"Unhandled event loop exception",1781250363940
+error,log,,,"Unhandled event loop exception",1781250363969
+error,log,,,"Unhandled event loop exception",1781250364000
+error,log,,,"Unhandled event loop exception",1781250364030
+error,log,,,"Unhandled event loop exception",1781250364059
+error,log,,,"Unhandled event loop exception",1781250364090
+error,log,,,"Unhandled event loop exception",1781250364119
+error,log,,,"Unhandled event loop exception",1781250364150
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250365332
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250499886
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250504849
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781250506061
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250508757
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250512947
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781250512955
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250514378
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250514591
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250518699
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250523622
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250526386
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250528039
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250532064
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781250620826
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250628400
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250631823
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250633275
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250634513
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250637298
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781250637558
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781250642779
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781250667093
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250678029
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250801950
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781250803081
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251675816
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781251679018
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251681216
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251682163
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251686565
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251686612
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251688613
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251695458
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781251696340
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.copy",1781251699231
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251700033
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251712509
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251736218
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251741912
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251754222
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251846246
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781251848417
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781251853115
+opened,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781251855549
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781251855627
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.copy",1781251866666
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.copy",1781251901882
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781251903235
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781251910393
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781251915226
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781251917935
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781251927023
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781251928740
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251932012
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251934037
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251936756
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251941370
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251944365
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251945576
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781251945917
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781251947405
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781251947615
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781251951695
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251987314
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781251991656
+activated,view,org.eclipse.ui.views,3.6.0.v20110928-1505,"org.eclipse.ui.views.ContentOutline",1781251991712
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781251991721
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252042300
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252052437
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781252052453
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252061147
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252121057
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781252121358
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781252122190
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252123570
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252125176
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252128711
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252129886
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781252130258
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252131709
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781252131975
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252136214
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781252180420
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252184668
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781252214686
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252218884
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781252243143
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252247314
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252285710
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252297373
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781252300521
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252327286
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252340957
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.copy",1781252453786
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252454363
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252464998
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252466499
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252489569
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252491364
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252601261
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252604912
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252607027
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.edit.paste",1781252607664
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781252608374
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781252609853
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252611110
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252612785
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252615382
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252616525
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781252616842
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252618177
+activated,view,org.eclipse.ui.console,3.5.100.v20111007_r372,"org.eclipse.ui.console.ConsoleView",1781252618391
+activated,view,com.altera.sbtgui.launch,13.13.0.132,"com.altera.sbtgui.launch.hardware.ByteStreamConsoleView",1781252622684
+activated,editor,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui.editor.CEditor",1781252729895
+executed,command,org.eclipse.ui,3.7.0.v20110928-1505,"org.eclipse.ui.file.save",1781252732896
+activated,view,org.eclipse.ui.navigator.resources,3.4.300.v20110928-1505,"org.eclipse.ui.navigator.ProjectExplorer",1781252735045
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252736547
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252738196
+deactivated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252742717
+activated,workbench,org.eclipse.ui.workbench,3.7.1.v20120104-1859,"",1781252743931
+executed,command,,,"com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchShortcut.run",1781252744259
+activated,perspective,com.altera.sbtgui.ui,,"com.altera.sbtgui.ui.cPerspective",1781253112468
+started,bundle,org.eclipse.osgi,3.7.2.v20120110-1415,"org.eclipse.osgi",1781253112468
+started,bundle,org.eclipse.equinox.simpleconfigurator,1.0.200.v20110815-1438,"org.eclipse.equinox.simpleconfigurator",1781253112468
+started,bundle,com.ibm.icu,4.4.2.v20110823,"com.ibm.icu",1781253112468
+started,bundle,org.eclipse.cdt.codan.checkers,1.0.1.201202111925,"org.eclipse.cdt.codan.checkers",1781253112471
+started,bundle,org.eclipse.cdt.codan.core,2.0.0.201202111925,"org.eclipse.cdt.codan.core",1781253112471
+started,bundle,org.eclipse.cdt.codan.core.cxx,1.0.0.201202111925,"org.eclipse.cdt.codan.core.cxx",1781253112471
+started,bundle,org.eclipse.cdt.codan.ui,2.0.1.201202111925,"org.eclipse.cdt.codan.ui",1781253112471
+started,bundle,org.eclipse.cdt.codan.ui.cxx,2.0.0.201202111925,"org.eclipse.cdt.codan.ui.cxx",1781253112471
+started,bundle,org.eclipse.cdt.core,5.3.2.201202111925,"org.eclipse.cdt.core",1781253112471
+started,bundle,org.eclipse.cdt.make.core,7.1.2.201202111925,"org.eclipse.cdt.make.core",1781253112471
+started,bundle,org.eclipse.cdt.make.ui,7.1.2.201202111925,"org.eclipse.cdt.make.ui",1781253112473
+started,bundle,org.eclipse.cdt.managedbuilder.core,8.0.2.201202111925,"org.eclipse.cdt.managedbuilder.core",1781253112473
+started,bundle,org.eclipse.cdt.managedbuilder.gnu.ui,8.0.2.201202111925,"org.eclipse.cdt.managedbuilder.gnu.ui",1781253112473
+started,bundle,org.eclipse.cdt.msw.build,1.0.0.201202111925,"org.eclipse.cdt.msw.build",1781253112473
+started,bundle,org.eclipse.cdt.ui,5.3.2.201202111925,"org.eclipse.cdt.ui",1781253112473
+started,bundle,org.eclipse.compare.core,3.5.200.I20110208-0800,"org.eclipse.compare.core",1781253112473
+started,bundle,org.eclipse.core.contenttype,3.4.100.v20110423-0524,"org.eclipse.core.contenttype",1781253112474
+started,bundle,org.eclipse.core.databinding.observable,1.4.0.I20110222-0800,"org.eclipse.core.databinding.observable",1781253112474
+started,bundle,org.eclipse.core.expressions,3.4.300.v20110228,"org.eclipse.core.expressions",1781253112474
+started,bundle,org.eclipse.core.filebuffers,3.5.200.v20110928-1504,"org.eclipse.core.filebuffers",1781253112474
+started,bundle,org.eclipse.core.filesystem,1.3.100.v20110423-0524,"org.eclipse.core.filesystem",1781253112474
+started,bundle,org.eclipse.core.jobs,3.5.101.v20120113-1953,"org.eclipse.core.jobs",1781253112474
+started,bundle,org.eclipse.core.net,1.2.100.I20110511-0800,"org.eclipse.core.net",1781253112474
+started,bundle,org.eclipse.core.resources,3.7.101.v20120125-1505,"org.eclipse.core.resources",1781253112476
+started,bundle,org.eclipse.core.runtime,3.7.0.v20110110,"org.eclipse.core.runtime",1781253112476
+started,bundle,org.eclipse.core.runtime.compatibility,3.2.100.v20100505,"org.eclipse.core.runtime.compatibility",1781253112476
+started,bundle,org.eclipse.core.runtime.compatibility.auth,3.2.200.v20110110,"org.eclipse.core.runtime.compatibility.auth",1781253112476
+started,bundle,org.eclipse.core.variables,3.2.500.v20110928-1503,"org.eclipse.core.variables",1781253112478
+started,bundle,org.eclipse.debug.core,3.7.1.v20111129-2031,"org.eclipse.debug.core",1781253112478
+started,bundle,org.eclipse.egit.core,1.3.0.201202151440-r,"org.eclipse.egit.core",1781253112478
+started,bundle,org.eclipse.egit.ui,1.3.0.201202151440-r,"org.eclipse.egit.ui",1781253112480
+started,bundle,org.eclipse.epp.mpc.ui,1.1.1.I20110907-0947,"org.eclipse.epp.mpc.ui",1781253112480
+started,bundle,org.eclipse.epp.usagedata.gathering,1.3.1.R201106061540,"org.eclipse.epp.usagedata.gathering",1781253112480
+started,bundle,org.eclipse.epp.usagedata.recording,1.3.1.R201106061540,"org.eclipse.epp.usagedata.recording",1781253112480
+started,bundle,org.eclipse.equinox.app,1.3.100.v20110321,"org.eclipse.equinox.app",1781253112480
+started,bundle,org.eclipse.equinox.common,3.6.0.v20110523,"org.eclipse.equinox.common",1781253112480
+started,bundle,org.eclipse.equinox.ds,1.3.1.R37x_v20110701,"org.eclipse.equinox.ds",1781253112481
+started,bundle,org.eclipse.equinox.event,1.2.100.v20110502,"org.eclipse.equinox.event",1781253112481
+started,bundle,org.eclipse.equinox.p2.core,2.1.1.v20120113-1346,"org.eclipse.equinox.p2.core",1781253112481
+started,bundle,org.eclipse.equinox.p2.directorywatcher,1.0.300.v20110815-1419,"org.eclipse.equinox.p2.directorywatcher",1781253112481
+started,bundle,org.eclipse.equinox.p2.engine,2.1.1.R37x_v20111003,"org.eclipse.equinox.p2.engine",1781253112482
+started,bundle,org.eclipse.equinox.p2.metadata,2.1.0.v20110815-1419,"org.eclipse.equinox.p2.metadata",1781253112482
+started,bundle,org.eclipse.equinox.p2.metadata.repository,1.2.0.v20110815-1419,"org.eclipse.equinox.p2.metadata.repository",1781253112482
+started,bundle,org.eclipse.equinox.p2.operations,2.1.1.R37x_v20111111,"org.eclipse.equinox.p2.operations",1781253112483
+started,bundle,org.eclipse.equinox.p2.reconciler.dropins,1.1.100.v20110815-1419,"org.eclipse.equinox.p2.reconciler.dropins",1781253112483
+started,bundle,org.eclipse.equinox.p2.repository,2.1.1.v20120113-1346,"org.eclipse.equinox.p2.repository",1781253112483
+started,bundle,org.eclipse.equinox.p2.ui.sdk.scheduler,1.0.100.v20110815-1419,"org.eclipse.equinox.p2.ui.sdk.scheduler",1781253112483
+started,bundle,org.eclipse.equinox.p2.updatechecker,1.1.200.v20110815-1419,"org.eclipse.equinox.p2.updatechecker",1781253112483
+started,bundle,org.eclipse.equinox.preferences,3.4.2.v20120111-2020,"org.eclipse.equinox.preferences",1781253112483
+started,bundle,org.eclipse.equinox.registry,3.5.101.R37x_v20110810-1611,"org.eclipse.equinox.registry",1781253112483
+started,bundle,org.eclipse.equinox.security,1.1.1.R37x_v20110822-1018,"org.eclipse.equinox.security",1781253112582
+started,bundle,org.eclipse.equinox.util,1.0.300.v20110502,"org.eclipse.equinox.util",1781253112582
+started,bundle,org.eclipse.help,3.5.100.v20110426,"org.eclipse.help",1781253112584
+started,bundle,org.eclipse.jface,3.7.0.v20110928-1505,"org.eclipse.jface",1781253112584
+started,bundle,org.eclipse.jgit,1.3.0.201202151440-r,"org.eclipse.jgit",1781253112584
+started,bundle,org.eclipse.jsch.core,1.1.300.I20110514-0800,"org.eclipse.jsch.core",1781253112584
+started,bundle,org.eclipse.linuxtools.cdt.autotools.core,1.0.2.201202152032,"org.eclipse.linuxtools.cdt.autotools.core",1781253112584
+started,bundle,org.eclipse.ltk.core.refactoring,3.5.201.r372_v20111101-0700,"org.eclipse.ltk.core.refactoring",1781253112585
+started,bundle,org.eclipse.ltk.ui.refactoring,3.6.0.v20110928-1453,"org.eclipse.ltk.ui.refactoring",1781253112585
+started,bundle,org.eclipse.mylyn.bugzilla.core,3.6.5.v20120123-0100,"org.eclipse.mylyn.bugzilla.core",1781253112585
+started,bundle,org.eclipse.mylyn.bugzilla.ui,3.6.0.v20110608-1400,"org.eclipse.mylyn.bugzilla.ui",1781253112587
+started,bundle,org.eclipse.mylyn.commons.identity,0.8.0.v20110608-1400,"org.eclipse.mylyn.commons.identity",1781253112587
+started,bundle,org.eclipse.mylyn.commons.net,3.6.0.v20110608-1400,"org.eclipse.mylyn.commons.net",1781253112587
+started,bundle,org.eclipse.mylyn.commons.ui,3.6.1.v20110720-0100,"org.eclipse.mylyn.commons.ui",1781253112587
+started,bundle,org.eclipse.mylyn.context.core,3.6.1.v20110720-0100,"org.eclipse.mylyn.context.core",1781253112587
+started,bundle,org.eclipse.mylyn.context.ui,3.6.1.v20120112-0100,"org.eclipse.mylyn.context.ui",1781253112587
+started,bundle,org.eclipse.mylyn.monitor.ui,3.6.0.v20110608-1400,"org.eclipse.mylyn.monitor.ui",1781253112587
+started,bundle,org.eclipse.mylyn.tasks.ui,3.6.5.v20120215-0100,"org.eclipse.mylyn.tasks.ui",1781253112587
+started,bundle,org.eclipse.mylyn.team.ui,3.6.1.v20110825-0100,"org.eclipse.mylyn.team.ui",1781253112587
+started,bundle,org.eclipse.search,3.7.0.v20110928-1504,"org.eclipse.search",1781253112587
+started,bundle,org.eclipse.team.core,3.6.0.I20110525-0800,"org.eclipse.team.core",1781253112587
+started,bundle,org.eclipse.team.cvs.core,3.3.400.I20110510-0800,"org.eclipse.team.cvs.core",1781253112591
+started,bundle,org.eclipse.team.cvs.ui,3.3.401.v20120126-1227,"org.eclipse.team.cvs.ui",1781253112591
+started,bundle,org.eclipse.team.ui,3.6.101.R37x_v20111109-0800,"org.eclipse.team.ui",1781253112591

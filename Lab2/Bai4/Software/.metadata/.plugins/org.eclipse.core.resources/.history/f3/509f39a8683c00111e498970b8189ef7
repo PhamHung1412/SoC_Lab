@@ -1,0 +1,43 @@
+/*
+ * source.c
+ *
+ *  Created on: Apr 20, 2026
+ *      Author: HP
+ */
+
+#include "stdio.h"
+#include "io.h"
+#include "system.h"
+/*
+void main(){
+	int a, b, x, y;
+	//y = 2x + 3 , x = 5
+	a = 2 & 0xf;
+	b = 3 & 0xf;
+	x = 5 & 0xf;
+	IOWR(COMPUTE_0_BASE, 0, a);
+	IOWR(COMPUTE_0_BASE, 1, b);
+	IOWR(COMPUTE_0_BASE, 2, x);
+	y = IORD(COMPUTE_0_BASE, 3);
+	printf("y = %d*x + %d = %d, x = %d\n", a, b, y, x );
+}
+*/
+
+/*
+ void main(){
+    int a, b, x, y;
+    volatile unsigned int *compute_ptr = (volatile unsigned int *) COMPUTE_0_BASE;
+    a = 2 & 0xf;
+    b = 3 & 0xf;
+    x = 5 & 0xf;
+
+    compute_ptr[0] = a;
+    compute_ptr[1] = b;
+    compute_ptr[2] = x;
+
+    y = compute_ptr[3];
+
+    printf("y = %d*x + %d = %d, x = %d\n", a, b, y, x );
+}
+ */
+
